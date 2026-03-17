@@ -1,4 +1,4 @@
-console.log("Hello Wrold")
+console.log("Hello, Git")
 
 function greet(name){
     return `Hello, ${name}!`;
